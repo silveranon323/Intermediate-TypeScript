@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1704067200000,
+    "title": "Learn TypeScript basics",
+    "status": "done"
+  },
+  {
+    "id": 1704153600000,
+    "title": "Set up project structure",
+    "status": "done"
+  },
+  {
+    "id": 1704240000000,
+    "title": "Implement task manager CLI",
+    "status": "in-progress"
+  },
+  {
+    "id": 1704326400000,
+    "title": "Add unit tests",
+    "status": "todo"
+  },
+  {
+    "id": 1704412800000,
+    "title": "Write documentation",
+    "status": "todo"
+  },
+  {
+    "id": 1704499200000,
+    "title": "Deploy to production",
+    "status": "todo"
+  }
+]
